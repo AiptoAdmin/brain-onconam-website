@@ -53,7 +53,7 @@ a{color:#2457A6}a:hover{color:#163C78}
 .reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0px entry 180px}
 }
 }
-@media (max-width: 680px){
+@media (max-width: 680px){.hero-brain{display:none}
 .h1{font-size:36px}.hl{white-space:normal}.h2{font-size:30px}.stat dd{font-size:42px}
 .stat{border-left:0;padding-left:0}
 .wmap{min-width:760px}
