@@ -36,7 +36,7 @@ a{color:#2457A6}a:hover{color:#163C78}
 .mchip.sq img{max-height:32px}
 .mchip:hover{z-index:3;border-color:#8FA3C0;box-shadow:0 14px 26px -12px rgba(14,30,51,0.45)}
 .grp{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase}
-.grp span{font-weight:600;color:#55637A;letter-spacing:0.06em}
+.grp span{font-weight:600;color:#55637A;letter-spacing:0.06em;white-space:nowrap}
 .wpcard{padding:24px 24px 12px}
 .wprow{display:flex;align-items:flex-start;gap:14px;padding:12px 0;border-top:1px solid #EEF1F5}
 .grp+.wprow{border-top:0}
@@ -59,6 +59,7 @@ a{color:#2457A6}a:hover{color:#163C78}
 .wmap{min-width:760px}
 .map-hint{display:block}
 }
+abbr[title]{text-decoration:underline dotted;text-underline-offset:2px;cursor:help}
 
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 @media print{.hdr{position:static}.reveal,.intro{animation:none!important}}

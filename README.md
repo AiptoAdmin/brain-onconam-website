@@ -36,8 +36,3 @@ Then open http://localhost:8000.
 ## Editing content
 
 All text is in `index.html`. Each section has an id (`about`, `consortium`, `workpackages`, `news`, `contact`). To add a news item, copy the `<article>` block in the `news` section.
-
-## Before going live
-
-- [ ] "All news" link in the News section: remove it or point it to a news archive once there is more than one item.
-- [ ] Domain registered (a .eu domain needs an EU/EEA-based registrant) and connected (see above).
