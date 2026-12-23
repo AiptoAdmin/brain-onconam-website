@@ -40,6 +40,5 @@ All text is in `index.html`. Each section has an id (`about`, `consortium`, `wor
 
 ## Before going live
 
-- [ ] Legal notice (`legal-notice.html`): replace the text highlighted in yellow with the details of the German company that operates the site (name, address, managing director, commercial register, VAT ID if any, email, phone). The privacy policy and accessibility page refer to the legal notice, so nothing else needs filling in.
 - [ ] "All news" link in the News section: remove it or point it to a news archive once there is more than one item.
 - [ ] Domain registered (a .eu domain needs an EU/EEA-based registrant) and connected (see above).
