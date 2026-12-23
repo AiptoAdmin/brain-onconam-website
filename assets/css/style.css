@@ -15,9 +15,6 @@ a{color:#2457A6}a:hover{color:#163C78}
 .h1{margin:0;font-family:'Space Grotesk',sans-serif;font-size:54px;line-height:1.06;font-weight:700;letter-spacing:-0.028em}
 .hl{white-space:nowrap}
 .h2{margin:0;font-family:'Space Grotesk',sans-serif;font-size:40px;line-height:1.12;font-weight:700;letter-spacing:-0.02em}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
-.btn-ghost{border:1px solid #B9C4D3;color:#0E1E33;background:#FFFFFF}
-.btn-ghost:hover{border-color:#2457A6;color:#2457A6}
 .stats{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));row-gap:24px}
 .stat{display:flex;flex-direction:column-reverse;gap:6px;padding:4px 28px;border-left:1px solid #E6EAF0}
 .stat:first-child{border-left:0;padding-left:0}
@@ -51,7 +48,7 @@ a{color:#2457A6}a:hover{color:#163C78}
 @keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion: no-preference){
 .intro{animation:rise 0.8s cubic-bezier(.2,.7,.2,1) both}
-.btn,.mchip,.nav a{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease,background-color .2s ease,color .2s ease}
+.mchip,.nav a{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease,background-color .2s ease,color .2s ease}
 @supports (animation-timeline: view()){
 .reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0px entry 180px}
 }

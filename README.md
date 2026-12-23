@@ -10,7 +10,6 @@ It is a static, single-page site: plain HTML and CSS with no build step, no Java
 index.html              the page
 legal-notice.html       legal notice (Impressum)
 privacy.html            privacy policy
-accessibility.html      accessibility statement
 favicon.svg             site icon (BRAIN-OncoNAM logo)
 assets/css/style.css    styles
 assets/fonts/           Inter and Space Grotesk (SIL Open Font License, licence texts included)
